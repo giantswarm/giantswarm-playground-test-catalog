@@ -25393,6 +25393,32 @@ entries:
           url: https://github.com/giantswarm/mctl/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-capa-identities-0.11.3-re235046bt20261214060928hc436f25.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.11.3-re235046bt20261214060928hc436f25/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.11.3-re235046bt20261214060928hc436f25/helm/bootstrap-cluster-capa-identities/values.schema.json
+    apiVersion: v2
+    appVersion: 0.11.3-re235046bt20261214060928hc436f25
+    created: "2026-12-14T06:09:55.59993731Z"
+    description: Creates CAPA identity resources (AWSClusterControllerIdentity + AWSClusterRoleIdentity)
+      needed before installing cluster-aws
+    digest: 7012ca8a98c8fc6c744f42d9054f3f7b4d60ac60f92910f8c202816c5506ffdc
+    home: https://github.com/giantswarm/mctl
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: bootstrap-cluster-capa-identities
+    sources:
+    - https://github.com/giantswarm/mctl
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-capa-identities-0.11.3-re235046bt20261214060928hc436f25.tgz
+    version: 0.11.3-re235046bt20261214060928hc436f25
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/mctl/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-capa-identities-0.11.3-re235046bt20261203103716ha50b730.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.11.3-re235046bt20261203103716ha50b730/README.md
       io.giantswarm.application.team: phoenix
@@ -99057,4 +99083,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-playground-test-catalog/velero-0.2.1-r4c02ffect20261031222559h6b9d960.tgz
     version: 0.2.1-r4c02ffect20261031222559h6b9d960
-generated: "2026-12-14T06:09:56.316285573Z"
+generated: "2026-12-14T06:09:55.598921222Z"
