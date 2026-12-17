@@ -56660,6 +56660,34 @@ entries:
           url: https://github.com/some-org/some-repo
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-crossplane-resources-0.12.2-r5f1ecfdbt20261217154105hf2d741c.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.12.2-r5f1ecfdbt20261217154105hf2d741c/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.12.2-r5f1ecfdbt20261217154105hf2d741c/helm/bootstrap-cluster-crossplane-resources/values.schema.json
+    apiVersion: v2
+    appVersion: 0.12.2-r5f1ecfdbt20261217154105hf2d741c
+    created: "2026-12-17T15:41:49.226055241Z"
+    description: Installs Crossplane providers, functions, and compositions needed
+      by the cluster chart
+    digest: 380c11f415c77025ebef02fe36c353d6f879884c1ccc1e6ae63c53b0e0f694fc
+    home: https://github.com/giantswarm/mctl
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: bootstrap-cluster-crossplane-resources
+    sources:
+    - https://github.com/some-org/some-repo
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-crossplane-resources-0.12.2-r5f1ecfdbt20261217154105hf2d741c.tgz
+    version: 0.12.2-r5f1ecfdbt20261217154105hf2d741c
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/mctl/issues
+        - name: Upstream project
+          url: https://github.com/some-org/some-repo
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-crossplane-resources-0.12.2-r5aa25357t20261217154111haa09d5e.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.12.2-r5aa25357t20261217154111haa09d5e/README.md
       io.giantswarm.application.team: phoenix
@@ -109245,4 +109273,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-playground-test-catalog/velero-0.2.1-r4c02ffect20261031222559h6b9d960.tgz
     version: 0.2.1-r4c02ffect20261031222559h6b9d960
-generated: "2026-12-17T15:41:46.549774847Z"
+generated: "2026-12-17T15:41:49.225079718Z"
