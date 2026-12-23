@@ -1134,6 +1134,31 @@ entries:
           url: https://github.com/giantswarm/mctl/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-0.12.5-rf9818d5ft20261223030956hc582ec2.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.12.5-rf9818d5ft20261223030956hc582ec2/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.12.5-rf9818d5ft20261223030956hc582ec2/helm/bootstrap-cluster/values.schema.json
+    apiVersion: v2
+    appVersion: 0.12.5-rf9818d5ft20261223030956hc582ec2
+    created: "2026-12-23T03:11:21.187078045Z"
+    description: Bootstrap chart that installs all required controllers via Flux HelmReleases
+    digest: b7d53073ab9bb9829e7ba31e836d4fc59970e08efa5d2686f17a64b6797d1c36
+    home: https://github.com/giantswarm/mctl
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: bootstrap-cluster
+    sources:
+    - https://github.com/giantswarm/mctl
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-0.12.5-rf9818d5ft20261223030956hc582ec2.tgz
+    version: 0.12.5-rf9818d5ft20261223030956hc582ec2
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/mctl/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/bootstrap-cluster-0.12.5-re235046bt20261221093311h8ceedb1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mctl/refs/tags/v0.12.5-re235046bt20261221093311h8ceedb1/README.md
       io.giantswarm.application.team: phoenix
@@ -115786,4 +115811,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-playground-test-catalog/velero-0.2.1-r4c02ffect20261031222559h6b9d960.tgz
     version: 0.2.1-r4c02ffect20261031222559h6b9d960
-generated: "2026-12-23T03:10:25.066807922Z"
+generated: "2026-12-23T03:11:21.186051876Z"
