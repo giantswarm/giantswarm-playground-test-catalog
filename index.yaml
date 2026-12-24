@@ -95221,6 +95221,54 @@ entries:
           url: https://github.com/dexidp/dex/
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/dex-app-3.10.1-rf2d08a87t20261224144830h1d625d9.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/dex-app/refs/tags/v3.10.1-rf2d08a87t20261224144830h1d625d9/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/dex-app/refs/tags/v3.10.1-rf2d08a87t20261224144830h1d625d9/helm/dex-app/values.schema.json
+    apiVersion: v2
+    appVersion: 3.10.1-rf2d08a87t20261224144830h1d625d9
+    created: "2026-12-24T14:49:20.852851384Z"
+    dependencies:
+    - name: dex
+      repository: ""
+      version: 0.26.0
+    description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
+      connectors
+    digest: 2610176c7747576cb48fda8d2a68ca190d571c0efdddcc3a52f694bc34351dc0
+    home: https://github.com/giantswarm/dex-app
+    icon: https://s.giantswarm.io/app-icons/dex/2/icon_light.svg
+    keywords:
+    - authentication
+    - oidc
+    maintainers:
+    - email: Kevin.Fox@pnnl.gov
+      name: kfox1111
+    - email: shane.starcher@gmail.com
+      name: sstarcher
+    - email: pete.brown@powerhrg.com
+      name: rendhalver
+    - email: vi7alya@gmail.com
+      name: vi7
+    - email: aaron@roydhouse.com
+      name: Aaron Roydhouse
+    - email: nbadger@mintel.com
+      name: Nick Badger
+    name: dex-app
+    sources:
+    - https://github.com/dexidp/dex/
+    - https://github.com/mintel/dex-k8s-authenticator
+    urls:
+    - https://giantswarm.github.io/giantswarm-playground-test-catalog/dex-app-3.10.1-rf2d08a87t20261224144830h1d625d9.tgz
+    version: 3.10.1-rf2d08a87t20261224144830h1d625d9
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/dex-app/issues
+        - name: Upstream project
+          url: https://github.com/dexidp/dex/
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-playground-test-catalog/dex-app-3.10.1-r4c02ffect20261219220420hf51eead.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/dex-app/refs/tags/v3.10.1-r4c02ffect20261219220420hf51eead/README.md
       io.giantswarm.application.team: shield
@@ -116996,4 +117044,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-playground-test-catalog/velero-0.2.1-r4c02ffect20261031222559h6b9d960.tgz
     version: 0.2.1-r4c02ffect20261031222559h6b9d960
-generated: "2026-12-24T06:09:51.56841961Z"
+generated: "2026-12-24T14:49:20.848980766Z"
